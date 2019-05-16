@@ -1,0 +1,1 @@
+https://www.huskyhoochu.com/issue-based-version-control-201/#open-issue
